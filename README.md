@@ -1,5 +1,6 @@
 # Automatic_Number_Plate_Recognition-ANPR
 Dự án này là một hệ thống Nhận dạng Biển số xe Tự động (LPR/ANPR) hoàn chỉnh, được xây dựng bằng cách kết hợp sức mạnh của mô hình phát hiện đối tượng YOLO và công nghệ Nhận dạng Ký tự Quang học (OCR).
+
 Hệ thống được tối ưu hóa để xử lý hình ảnh và luồng video trong thời gian thực, tự động định vị và đọc biển số xe với độ chính xác vượt trội, phục vụ cho các ứng dụng đòi hỏi tốc độ và độ tin cậy cao như quản lý bãi đỗ xe thông minh, kiểm soát ra vào tự động, hệ thống giao thông thông minh (ITS).
 
 Luồng xử lý (Pipeline) cốt lõi:
